@@ -32,7 +32,7 @@ It allows you to store, retrieve, list, and delete credentials with encryption.
 
 ```bash
 git clone https://github.com/mahtab89/CLI-Password-Manager.git
-cd CLI-Password-Manager.git
+cd CLI-Password-Manager
 npm install
 ```
 
